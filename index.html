@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voice Translator</title>
+<meta name="theme-color" content="#14213d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="side them" id="side-b"></section>
+<div class="bar">
+  <button id="flip">Flip top half</button>
+  <span id="status" role="status">Starting…</span>
+  <button id="repeat" disabled>Play again</button>
+</div>
+<section class="side me" id="side-a"></section>
+
+<div id="setup" hidden>
+  <div class="card">
+    <h1>Get ready for offline use</h1>
+    <p id="setup-text"></p>
+    <progress id="setup-bar" max="1" value="0" hidden></progress>
+    <p id="setup-note" class="note"></p>
+    <button id="setup-go" class="go">Download</button>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

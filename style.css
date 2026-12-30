@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; overscroll-behavior: none; }
+body { display: flex; flex-direction: column; height: 100dvh; font: 17px/1.4 system-ui, "Noto Sans Devanagari", sans-serif; background: #0d1628; }
+button, select { font: inherit; border: 0; border-radius: 12px; cursor: pointer; }
+button:focus-visible, select:focus-visible { outline: 3px solid #fca311; outline-offset: 2px; }
+.side { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; }
+.me { background: #f4f6fb; color: #14213d; padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+.them { background: #14213d; color: #f4f6fb; padding-top: max(14px, env(safe-area-inset-top)); }
+.them.flip { transform: rotate(180deg); }
+.side select { align-self: center; padding: 8px 14px; background: #fff; color: #14213d; min-height: 44px; }
+.me select { box-shadow: 0 0 0 1px #c5cde0; }
+.text { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; }
+.text > div { margin: auto 0; text-align: center; overflow-wrap: anywhere; }
+.big { font-size: clamp(20px, 6.2vw, 30px); font-weight: 600; }
+.small { font-size: 15px; opacity: .75; margin-top: 6px; }
+.mic { min-height: 64px; font-size: 19px; font-weight: 600; background: #fca311; color: #14213d; width: 100%; }
+.mic.on { background: #c1121f; color: #fff; }
+.mic:disabled { opacity: .45; }
+.bar { display: flex; align-items: center; gap: 8px; padding: 6px 10px; color: #dfe5f3; font-size: 14px; }
+.bar button { background: #26365c; color: #fff; padding: 8px 10px; min-height: 44px; font-size: 14px; flex: none; }
+.bar button:disabled { opacity: .4; }
+#status { flex: 1; text-align: center; line-height: 1.25; }
+#status.bad { color: #ffb4a8; }
+#setup { position: fixed; inset: 0; background: #0d1628e6; display: grid; place-items: center; padding: 20px; }
+.card { background: #fff; color: #14213d; border-radius: 18px; padding: 24px; max-width: 420px; width: 100%; display: grid; gap: 14px; }
+.card h1 { font-size: 22px; line-height: 1.2; }
+.card progress { width: 100%; height: 14px; accent-color: #14213d; }
+.go { background: #14213d; color: #fff; min-height: 54px; font-weight: 600; }
+.go:disabled { opacity: .5; }
+.note { font-size: 14px; }
+.note:empty { display: none; }
